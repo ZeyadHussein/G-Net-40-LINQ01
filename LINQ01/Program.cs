@@ -89,6 +89,22 @@
             //    Console.WriteLine($"{p.Name} - {p.Price} - {p.StockStatus}");
             #endregion
 
+            #region Q7: Product name with position (1-based)
+
+            // Create an anonymous type that contains the product's name and its position in the original list (starting from 1). Print each product's position and name.
+
+            //code
+            //var indexedProducts = products.Select((p, i) => new
+            //{
+            //    Position = i + 1,
+            //    Name = p.ProductName
+            //});
+
+            //foreach (var item in indexedProducts)
+            //    Console.WriteLine($"{item.Position}. {item.Name}");
+            #endregion
+
+
 
 
 
