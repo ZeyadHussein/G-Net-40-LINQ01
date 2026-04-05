@@ -174,6 +174,21 @@
             #endregion
 
 
+            #region Q13: Digits with second letter 'i' reversed
+            // Given an array of digit names, get those that have 'i' as the second letter and reverse their order. Print each resulting digit name.
+            //code
+
+            //string[] digits = { "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine" };
+
+            //var result = digits
+            //    .Where(d => d.Length > 1 && d[1] == 'i')
+            //    .Reverse();
+
+            //foreach (var d in result)
+            //    Console.WriteLine(d);
+            #endregion
+
+
 
 
 
