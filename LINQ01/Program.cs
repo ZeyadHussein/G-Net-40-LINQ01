@@ -63,6 +63,19 @@
             //    Console.WriteLine($"{p.ProductName} - {p.UnitPrice}");
             #endregion
 
+            #region Q5: In-stock Condiments
+            // Get products that are in stock (UnitsInStock > 0) and belong to the "Condiments" category. Print each product's name and stock quantity.
+
+            //code
+            //var condiments = products
+            //    .Where(p => p.UnitsInStock > 0 && p.Category == "Condiments");
+
+            //foreach (var p in condiments)
+            //    Console.WriteLine($"{p.ProductName} - Stock: {p.UnitsInStock}");
+            #endregion
+
+
+
 
         }
     }
