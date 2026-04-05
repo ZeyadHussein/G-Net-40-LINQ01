@@ -53,6 +53,17 @@
             //    Console.WriteLine($"{p.ProductName} - {p.UnitPrice}");
             #endregion
 
+            #region Q4: Products with price between 10 and 30
+            // Get products with UnitPrice between 10 and 30 (inclusive). Print each product's name and price.
+
+            //code
+            //var priceRange = products.Where(p => p.UnitPrice >= 10 && p.UnitPrice <= 30);
+
+            //foreach (var p in priceRange)
+            //    Console.WriteLine($"{p.ProductName} - {p.UnitPrice}");
+            #endregion
+
+
         }
     }
 }
