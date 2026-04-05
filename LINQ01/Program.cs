@@ -130,6 +130,20 @@
             //    Console.WriteLine($"{p.ProductName} - Stock: {p.UnitsInStock}");
             #endregion
 
+            #region Q10: Query syntax orders from 1997+
+            // Using query syntax, get orders with OrderDate in 1997 or later. Print each order's CustomerID and OrderDate.
+
+            //code
+            //var recentOrders =
+            //    from o in orders
+            //    where o.OrderDate.Year >= 1997
+            //    select new { o.CustomerID, o.OrderDate };
+
+            //foreach (var o in recentOrders)
+            //    Console.WriteLine($"{o.CustomerID} - {o.OrderDate}");
+            #endregion
+
+
 
 
 
