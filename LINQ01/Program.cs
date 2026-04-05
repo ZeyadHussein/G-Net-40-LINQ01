@@ -4,7 +4,33 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            var products = new List<Product>
+            {
+                new Product { ProductName = "Chai", Category = "Beverages", UnitPrice = 18, UnitsInStock = 39 },
+                new Product { ProductName = "Chang", Category = "Beverages", UnitPrice = 19, UnitsInStock = 17 },
+                new Product { ProductName = "Aniseed Syrup", Category = "Condiments", UnitPrice = 10, UnitsInStock = 13 },
+                new Product { ProductName = "Chef Anton's Cajun Seasoning", Category = "Condiments", UnitPrice = 22, UnitsInStock = 53 },
+                new Product { ProductName = "Ikura", Category = "Seafood", UnitPrice = 31, UnitsInStock = 20 },
+                new Product { ProductName = "Konbu", Category = "Seafood", UnitPrice = 6, UnitsInStock = 24 }
+            };
+
+            var orders = new List<Order>
+            {
+                new Order { CustomerID = "ALFKI", OrderDate = new DateTime(1997, 5, 6) },
+                new Order { CustomerID = "BONAP", OrderDate = new DateTime(1998, 10, 12) },
+                new Order { CustomerID = "CACTU", OrderDate = new DateTime(1996, 3, 15) }
+            };
+
+            #region Q1: Get all Seafood products
+            // Get all products from the "Seafood" category. Print each product's name and price. 
+
+            //code
+            var seafoodProducts = products.Where(p => p.Category == "Seafood");
+
+            foreach (var p in seafoodProducts)
+                Console.WriteLine($"{p.ProductName} - {p.UnitPrice}");
+            #endregion
+
         }
     }
 }
