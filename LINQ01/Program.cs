@@ -143,6 +143,21 @@
             //    Console.WriteLine($"{o.CustomerID} - {o.OrderDate}");
             #endregion
 
+            #region Q11: Show position with ProductName
+            // Create an anonymous type that contains the product's name and its position in the original list (starting from 1). Print each product's position and name.
+
+            //code
+
+            //var posProducts = products.Select((p, i) => new
+            //{
+            //    Position = i + 1,
+            //    Name = p.ProductName
+            //});
+
+            //foreach (var item in posProducts)
+            //    Console.WriteLine($"{item.Position} - {item.Name}");
+            #endregion
+
 
 
 
