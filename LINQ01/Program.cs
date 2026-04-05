@@ -158,6 +158,20 @@
             //    Console.WriteLine($"{item.Position} - {item.Name}");
             #endregion
 
+            #region Q12: Sort words by length then case-insensitive
+            // Given an array of words, sort them first by their length in ascending order, and then by their value in a case-insensitive manner. Print each word.
+
+            //code
+
+            //string[] words = { "aPPLE", "AbAcUs", "bRaNcH", "BlUeBeRrY", "ClOvEr", "cHeRry" };
+
+            //var sortedWords = words
+            //    .OrderBy(w => w.Length)
+            //    .ThenBy(w => w, StringComparer.OrdinalIgnoreCase);
+
+            //foreach (var w in sortedWords)
+            //    Console.WriteLine(w);
+            #endregion
 
 
 
