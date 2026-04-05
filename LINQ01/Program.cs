@@ -118,6 +118,17 @@
             //    Console.WriteLine($"{p.Category} - {p.ProductName} - {p.UnitPrice}");
             #endregion
 
+            #region Q9: Beverages sorted by stock desc
+            // Get products in the "Beverages" category and sort them by UnitsInStock in descending order. Print each product's name and stock quantity.
+
+            //code
+            //var beverages = products
+            //    .Where(p => p.Category == "Beverages")
+            //    .OrderByDescending(p => p.UnitsInStock);
+
+            //foreach (var p in beverages)
+            //    Console.WriteLine($"{p.ProductName} - Stock: {p.UnitsInStock}");
+            #endregion
 
 
 
