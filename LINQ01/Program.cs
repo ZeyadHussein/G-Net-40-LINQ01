@@ -41,6 +41,18 @@
             //    Console.WriteLine(name);
             #endregion
 
+            #region Q3: Sort by UnitPrice ascending
+
+            // Sort the products by UnitPrice in ascending order. Print each product's name and price.
+
+            //code
+
+            //var sortedByPrice = products.OrderBy(p => p.UnitPrice);
+
+            //foreach (var p in sortedByPrice)
+            //    Console.WriteLine($"{p.ProductName} - {p.UnitPrice}");
+            #endregion
+
         }
     }
 }
