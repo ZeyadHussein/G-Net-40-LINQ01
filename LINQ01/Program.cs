@@ -74,6 +74,21 @@
             //    Console.WriteLine($"{p.ProductName} - Stock: {p.UnitsInStock}");
             #endregion
 
+            #region Q6: Anonymous type (Name, Price, StockStatus)
+            // Create an anonymous type that contains the product's name, price, and a stock status (e.g., "Available" if UnitsInStock > 0, otherwise "Out of Stock"). Print each product's name, price, and stock status.
+
+            //code
+            //var productStatus = products.Select(p => new
+            //{
+            //    Name = p.ProductName,
+            //    Price = p.UnitPrice,
+            //    StockStatus = p.UnitsInStock > 0 ? "Available" : "Out of Stock"
+            //});
+
+            //foreach (var p in productStatus)
+            //    Console.WriteLine($"{p.Name} - {p.Price} - {p.StockStatus}");
+            #endregion
+
 
 
 
