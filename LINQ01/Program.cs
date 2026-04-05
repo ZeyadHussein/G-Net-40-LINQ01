@@ -105,6 +105,21 @@
             #endregion
 
 
+            #region Q8: Sort by Category asc then Price desc
+
+            // Sort the products first by Category in ascending order, and then by UnitPrice in descending order. Print each product's category, name, and price.
+
+            //code
+            //var sortedProducts = products
+            //    .OrderBy(p => p.Category)
+            //    .ThenByDescending(p => p.UnitPrice);
+
+            //foreach (var p in sortedProducts)
+            //    Console.WriteLine($"{p.Category} - {p.ProductName} - {p.UnitPrice}");
+            #endregion
+
+
+
 
 
 
