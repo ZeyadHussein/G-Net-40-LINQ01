@@ -25,10 +25,20 @@
             // Get all products from the "Seafood" category. Print each product's name and price. 
 
             //code
-            var seafoodProducts = products.Where(p => p.Category == "Seafood");
+            //var seafoodProducts = products.Where(p => p.Category == "Seafood");
 
-            foreach (var p in seafoodProducts)
-                Console.WriteLine($"{p.ProductName} - {p.UnitPrice}");
+            //foreach (var p in seafoodProducts)
+            //    Console.WriteLine($"{p.ProductName} - {p.UnitPrice}");
+            #endregion
+
+            #region Q2: Get only product names
+
+            // Get only the product names. Print each name.
+            //code
+            //var productNames = products.Select(p => p.ProductName);
+
+            //foreach (var name in productNames)
+            //    Console.WriteLine(name);
             #endregion
 
         }
